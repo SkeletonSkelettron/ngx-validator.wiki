@@ -7,3 +7,5 @@ For this library's documentation please navigate to following pages:
 [Class property decorators](https://github.com/SkeletonSkelettron/ngx-validator/wiki/Class-property-decorators)
 
 [ngx-validator directive ](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-validator-directive)
+
+[<ngx-label-for> component](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-label-for--component)
