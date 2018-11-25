@@ -16,9 +16,9 @@ import { Component, OnInit } from '@angular/core';
 import { Hero } from '../hero';
 
 @Component({
-  selector: 'app-gg',
-  templateUrl: './gg.component.html',
-  styleUrls: ['./gg.component.css']
+  selector: 'app-hero',
+  templateUrl: './hero.component.html',
+  styleUrls: ['./hero.component.css']
 })
 export class GgComponent implements OnInit {
 
