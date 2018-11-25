@@ -52,28 +52,29 @@ export class HeroComponent implements OnInit {
 ### Custom template support
 This component can also support custom templates for specified fields:  
 ```html
-    <ngx-form-for
-        [model]="model"
-        (submitForm)="submitValue($event)">
-        <ng-template
-            ngxCustomTemplateFor="power"
-            let-data>
-            <kendo-dropdownlist
-                [data]="listItems"
-                [textField]="'text'"
-                [valueField]="'value'"
-                name="power"
-                [(ngModel)]="data.model.power">
-            </kendo-dropdownlist>
-            <ngx-validator-for [errors]="data.form.controls['power']?.errors"></ngx-validator-for>
+<ngx-form-for
+    [model]="model"
+    (submitForm)="submitValue($event)">
 
-        </ng-template>
+    <ng-template
+        ngxCustomTemplateFor="power"
+        let-data>
+        <kendo-dropdownlist
+            [data]="listItems"
+            [textField]="'text'"
+            [valueField]="'value'"
+            name="power"
+            [(ngModel)]="data.model.power">
+        </kendo-dropdownlist>
+        <ngx-validator-for [errors]="data.form.controls['power'].errors"></ngx-validator-for>
 
-        <ng-template
-            ngxCustomTemplateFor="age"
-            let-data>
-            <h4>{{data.model.age}}</h4>
-        </ng-template>
+    </ng-template>
 
-    </ngx-form-for>
+    <ng-template
+        ngxCustomTemplateFor="age"
+        let-data>
+        <h4>{{data.model.age}}</h4>
+    </ng-template>
+
+</ngx-form-for>
 ```
