@@ -13,7 +13,7 @@
 11. NotContains(param: ParamInputModel)
 12. StringLength(param: RangeInputModel)
 13. Email(param: string)
-14. Range(param: RangeInputModel)
+14. ValueRange(param: RangeInputModel)
 15. Custom(param: ParamInputModel)
 16. NoForm()
 17. ReadOnly()
@@ -56,7 +56,7 @@ Suppose, we have following class
 ```javascript
 class Hero {
 
-  id?: number;
+  id: number;
   heroName?: string;
   email: string;
   creditCard: string;
@@ -65,6 +65,9 @@ class Hero {
   age: number;
   power: number;
   birthdate: Date;
+  password: string;
+  confirmPassword: string;
+  driverLicenseNumber: string;
   alterEgo?: string;
 
   constructor() {
@@ -78,80 +81,136 @@ class Hero {
     this.mobile = '';
     this.power = 2;
     this.birthdate = null;
+    this.password = '';
+    this.confirmPassword = '';
+    this.driverLicenseNumber = '';
   }
 
 }
 ```
 ### DataType
-used by directive `ngx-validator` and components: `<ngx-input-for>` and `<ngx-form-for>`
-evaluates input's value and generates error if entered value is not number
+Checks entered value and generates error if entered value is not number.
 ```javascript
   @DataType({value: DataTypeEnum.Number, error: 'Value should be number'})
   age: number;
 ```
 
 ### CreditCard
+Checks if entered value is valid credit card number
 ```javascript
   @CreditCard({ error: 'Value should be a valid credit card number' })
   creditCard: string;
 ```
 
 ### Contains
+Checks if entered value contains some user defined value.
 ```javascript
+  @Contains({ value: 'ick', error: 'Value should contain "ick"' })
+  heroName: string;
 ```
 
 ### Compare
+Checks if property value matches user specified property's value
 ```javascript
+  @Compare({ field: 'password', error: 'value does not match password' })
+  confirmPassword: string;
 ```
 
 ### Name
+Defines property name. Used by `<ngx-label-for>`
 ```javascript
+  @Name('Hero\'s  email')
+  email: string;
 ```
 
 ### Required
+Checks if property value is not null or undefined
 ```javascript
+  @Required('Hero's name is required')
+  heroName?: string;
 ```
 
 ### RequiredIf
+Checks if value is set if class's other property has specific value 
 ```javascript
+  @RequiredIf({ field: 'age', value: 18, error: 'hero should have driver's license number' })
+  driverLicenseNumber: string;
 ```
 
 ### Pattern
+Checks if entered value matches specified pattern
 ```javascript
+  @Pattern({ value: /^[0-9]{6}$/, error: 'Value should be a valid phone number' })
+  mobile: string;
 ```
 
 ### MinValue
+Checks if entered value is greater than specified value
 ```javascript
+  @MinValue({ value: 21, error: 'Hero's age should be more than 21' })
+  age: number;
 ```
 
 ### MaxValue
+Checks if entered value is less than specified value
 ```javascript
+  @MaxValue({ value: 60, error: 'Hero's age should be no more than 60' })
+  age: number;
 ```
 
 ### NotContains
+Checks if entered value contains some user defined value.
 ```javascript
+  @NotContains({ value: 'ick', error: 'Value should contain "ick"' })
+  heroName: string;
 ```
 
 ### StringLength
+Checks if entered value's length is greater than min and less than max value.  Parameter `min` is optional
 ```javascript
+  @StringLength({ min: 5, max: 10, error: 'field must be  {0} and max {1} simbols length' })
+  heroName?: string;
 ```
 
 ### Email
+Checks if entered value is valid email
 ```javascript
+  @Email('Value should be an email')
+  email: string;
 ```
 
-### Range
+### ValueRange
+Checks if entered value is in specified range
 ```javascript
+  @ValueRange({min: 21, max: 60, error: 'Hero's age should be between 21 and 60 years'})
+  age: number;
 ```
 
 ### Custom
+  Defines custom validation logic and checks if entered value meets it
 ```javascript
+  @Custom({
+    value: 17, error: 'Hero's age should not be when email is "pref.ge1@gmail.com" and name is "Ricci"', 
+   customFunc: (value: number, hr: Hero) => {
+      if (hr.email === 'pref.ge1@gmail.com' && hr.heroName === 'Ricci') {
+        return false;
+      }
+      return true;
+    }
+  })
+  age: number;
 ```
 
 ### NoForm
+Tells `<ngx-form-for>` form generator component not to generate input for this property
 ```javascript
+  @NoForm()
+  id?: number;
 ```
 
 ### ReadOnly
+Sets input to readonly mode
 ```javascript
+  @ReadOnly()
+  alterEgo?: string;
 ```
