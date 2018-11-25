@@ -8,4 +8,4 @@ For this library's documentation please navigate to following pages:
 
 [ngx-validator directive ](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-validator-directive)
 
-[<ngx-label-for> component](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-label-for--component)
+[`<ngx-label-for>` component](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-label-for--component)
