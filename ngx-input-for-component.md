@@ -61,3 +61,37 @@ export class HeroComponent implements OnInit {
 }
 
 ```
+
+### Custom template support
+In some cases we might want to use our own or third party input components for this custom validation logic to work.  
+In this case we can define custom template insite `<ngx-input-for>` component and custom validation logic will work as usual.  
+Sample: 
+
+```html
+<form #heroForm="ngForm">
+  <ngx-label-for [model]="heroItem" [field]="'heroName'"></ngx-label-for>
+
+  <ngx-input-for
+    [model]="heroItem"
+    [(ngModel)]="heroItem.Position"
+    name="Position"
+    [inputClass]="'form-control input-sm'">
+      <ng-template
+         ngxCustomTemplateFor
+         let-model>
+            <kendo-dropdownlist
+               [(ngModel)]="model.Position"
+               name="Position"
+               [data]="PositionsList"
+               [textField]="'Text'"
+               [valueField]="'Text'">
+           </kendo-dropdownlist>
+     </ng-template>
+  </ngx-input-for>
+
+  <ngx-validator-for [errors]="heroForm.controls['heroName']?.errors"></ngx-validator-for>
+
+  <input type="submit" value="Save" >
+</form>
+
+```
