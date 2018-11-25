@@ -1,4 +1,4 @@
-This library has following class property decorators:
+# This library has **following **class property decorators:
 
 1. DataType(param: ParamInputModel)
 2. CreditCard(param: ParamInputModel)
@@ -18,7 +18,7 @@ This library has following class property decorators:
 16. NoForm()
 17. ReadOnly()
 
-###Input parameter types are following:
+## Input parameter types are following:
 
 ```javascript
 export interface ParamInputModel {
@@ -48,9 +48,9 @@ export enum DataTypeEnum {
     Upload
 }
 ```
-###Usage
+## Usage
 
-####NoForm()
+### NoForm()
  This function tells ngx-form-for component not to generate any input for field 
 
 ```javascript
