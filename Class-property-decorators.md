@@ -17,6 +17,7 @@
 15. Custom(param: ParamInputModel)
 16. NoForm()
 17. ReadOnly()
+18. Placeholder(param: string)
 
 ### Input parameter types are following:
 
@@ -213,4 +214,11 @@ Sets input to readonly mode
 ```javascript
   @ReadOnly()
   alterEgo?: string;
+```
+
+### Placeholder
+Sets input's placeholder value
+```javascript
+  @Placeholder('Input hero\'s name')
+  heroName: string;
 ```
