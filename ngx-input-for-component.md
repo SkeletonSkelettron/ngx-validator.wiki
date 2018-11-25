@@ -1,9 +1,13 @@
 `<ngx-input-for>` is angrular component, which creates html input(or other) element and sets it type and validates it  based on property decorator metadata. Setting html input type works if we use @Datatype decorator on class property.  
 Currently following types are supported:  
 
-@DataType({value: DataTypeEnum.Url, error: 'Value should be number'}) will produce `<a>` element, with `[href]="propertyValue"`  
+@DataType({value: DataTypeEnum.Url, error: 'Value should be number'})
+***
+ will produce `<a>` element, with `[href]="propertyValue"`  
 
-@DataType({value: DataTypeEnum.ImageUrl, error: 'Value should be number'}) will produce `<img>` element, with `type="password"`  
+@DataType({value: DataTypeEnum.ImageUrl, error: 'Value should be number'})
+***
+ will produce `<img>` element, with `type="password"`  
 
 @DataType({value: DataTypeEnum.Password, error: 'Value should be number'}) will produce `<input>` element, with `[src]="propertyValue"`  
 
