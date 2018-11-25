@@ -1,4 +1,4 @@
-Welcome to the ngx-validator wiki!
+**Welcome to the ngx-validator wiki!**
 
 For this library's documentation please navigate to following pages:
 
