@@ -49,69 +49,23 @@ export enum DataTypeEnum {
 }
 ```
 
-#### NoForm()
- This function tells ngx-form-for component not to generate any input for field 
+## Usage 
+
+Suppose, we have following class 
 
 ```javascript
-export class Hero {
+class Hero {
 
-  @NoForm()
-  @Name('Hero Id')
   id?: number;
-
-  @Name('Hero Name')
-  @Required('field required')
-  @Placeholder('placeholder')
-  @StringLength({ min: 5, max: 10, error: 'field must be  {0} and max {1} simbols length' })
-  // @DataType({ value: DataTypeEnum.Number, error: '' })
   heroName?: string;
-
-  @Name('Hero\'s  email')
-  @Required('Email is required')
-  @Placeholder('email')
-  @Email('Value should be an email')
-
   email: string;
-
-  @Name('Hero\'s  credit card')
-  // @Compare({ field: 'heroName', error: 'field does not match name' })
-  @Required('aucilebelia')
-  // @Contains({ value: '123', error: 'უნდა შეიცავდეს 123ს' })
-  // @CreditCard({ error: 'Value should be a valid credit card number' })
   creditCard: string;
-
-  @Name('Hero\'s  Bank Account')
-  // @IBAN({error: 'Value should be a valid IBAN'})
   bankAccount: string;
-
-  @Pattern({ value: /^[0-9]{6}$/, error: 'Value should be a valid phone number' })
   mobile: string;
-
-
-  @Name('Hero age')
-  // @MinValue({ value: 21, error: 'Value should be more than 21' })
-  @DataType({ value: DataTypeEnum.Number, error: 'Value should be typeof integer' })
-  @ValueRange({min: 1, max: 10, error: '1 dan 10mde'})
-  // @Custom({
-  //   value: 17, error: 'ბიძინას მოუხან ჩამომთრევი', customFunc: (value: number, hr: Hero) => {
-  //     if (hr.email === 'pref.ge1@gmail.com' && hr.heroName === 'ბიძინა') {
-  //       return false;
-  //     }
-  //     return true;
-  //   }
-  // })
-  // @RequiredIf({ field: 'heroName', value: 'ზღარიბი', error: 'სახელი თუ ქვია ზღარიბი, მაშინ აუცილებელია' })
   age: number;
-
-  @Required('Value is required')
-  @DataType({ value: DataTypeEnum.Number, error: 'value should be a number' })
-  public power: number;
-
-  @RequiredIf({ field: 'heroName', value: 'ზღარიბი', error: 'სახელი თუ ქვია ზღარიბი, მაშინ აუცილებელია' })
+  power: number;
   birthdate: Date;
-
-  @ReadOnly()
-  public alterEgo?: string;
+  alterEgo?: string;
 
   constructor() {
     this.age = 33;
@@ -127,5 +81,77 @@ export class Hero {
   }
 
 }
+```
+### DataType
+used by directive `ngx-validator` and components: `<ngx-input-for>` and `<ngx-form-for>`
+evaluates input's value and generates error if entered value is not number
+```javascript
+  @DataType({value: DataTypeEnum.Number, error: 'Value should be number'})
+  age: number;
+```
 
+### CreditCard
+```javascript
+  @CreditCard({ error: 'Value should be a valid credit card number' })
+  creditCard: string;
+```
+
+### Contains
+```javascript
+```
+
+### Compare
+```javascript
+```
+
+### Name
+```javascript
+```
+
+### Required
+```javascript
+```
+
+### RequiredIf
+```javascript
+```
+
+### Pattern
+```javascript
+```
+
+### MinValue
+```javascript
+```
+
+### MaxValue
+```javascript
+```
+
+### NotContains
+```javascript
+```
+
+### StringLength
+```javascript
+```
+
+### Email
+```javascript
+```
+
+### Range
+```javascript
+```
+
+### Custom
+```javascript
+```
+
+### NoForm
+```javascript
+```
+
+### ReadOnly
+```javascript
 ```
