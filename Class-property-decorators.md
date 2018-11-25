@@ -126,7 +126,7 @@ Defines property name. Used by `<ngx-label-for>`
 ### Required
 Checks if property value is not null or undefined
 ```javascript
-  @Required('Hero's name is required')
+  @Required('Hero\'s name is required')
   heroName?: string;
 ```
 
