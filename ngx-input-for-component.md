@@ -69,7 +69,7 @@ Sample:
 
 ```html
 <form #heroForm="ngForm">
-  <ngx-label-for [model]="heroItem" [field]="'heroName'"></ngx-label-for>
+  <ngx-label-for [model]="heroItem" [field]="'Position'"></ngx-label-for>
 
   <ngx-input-for
     [model]="heroItem"
@@ -89,7 +89,7 @@ Sample:
      </ng-template>
   </ngx-input-for>
 
-  <ngx-validator-for [errors]="heroForm.controls['heroName']?.errors"></ngx-validator-for>
+  <ngx-validator-for [errors]="heroForm.controls['Position']?.errors"></ngx-validator-for>
 
   <input type="submit" value="Save" >
 </form>
