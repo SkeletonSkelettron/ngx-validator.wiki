@@ -74,8 +74,7 @@ Sample:
   <ngx-input-for
     [model]="heroItem"
     [(ngModel)]="heroItem.Position"
-    name="Position"
-    [inputClass]="'form-control input-sm'">
+    name="Position">
       <ng-template
          ngxCustomTemplateFor
          let-model>
