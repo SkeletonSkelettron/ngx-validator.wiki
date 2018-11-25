@@ -6,4 +6,4 @@ For this library's documentation please navigate to following pages:
 
 [Class property decorators](https://github.com/SkeletonSkelettron/ngx-validator/wiki/Class-property-decorators)
 
-[Directive ngx validator](https://github.com/SkeletonSkelettron/ngx-validator/wiki/Directive-ngx-validator)
+[ngx-validator directive ](https://github.com/SkeletonSkelettron/ngx-validator/wiki/Directive-ngx-validator)
