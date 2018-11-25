@@ -11,6 +11,7 @@ Currently following types are supported:
 
 **@DataType({value: DataTypeEnum.MultilineText, error: ''})** will produce `<textarea>` element  
 
+In any other cases it will output `<input>` element, with `type="text" `
 
 It has following parameters:
 
