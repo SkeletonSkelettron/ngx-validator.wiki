@@ -14,7 +14,7 @@ Sample usage:
 
 ```html
 <form #heroForm="ngForm">
-  <ngx-label-for [model]="heroItem" [field]="'heroName'" [labelClass]="'label-default'"></ngx-label-for>
+  <ngx-label-for [model]="heroItem" [field]="'heroName'"></ngx-label-for>
   <input name="heroName" [(ngModel)]="heroItem.heroName" [ngx-validator]="heroItem"/>
   <ngx-validator-for [errors]="heroForm.controls['heroName']?.errors"></ngx-validator-for>
   <input type="submit" value="Save" >
