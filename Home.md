@@ -14,5 +14,5 @@ For this library's documentation please navigate to following pages:
 
 [**`<ngx-input-for>` component**](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-input-for-component)
 
-[**<ngx-form-for> component**](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-form-for-component)
+[**`<ngx-form-for>` component**](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-form-for-component)
 
