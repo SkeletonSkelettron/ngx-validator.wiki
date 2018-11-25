@@ -11,3 +11,5 @@ For this library's documentation please navigate to following pages:
 [**`<ngx-label-for>` component**](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-label-for--component)
 
 [**`<ngx-validator-for>` component**](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-validator-for-component)
+
+[**`<ngx-input-for>` component**](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-input-for-component)
