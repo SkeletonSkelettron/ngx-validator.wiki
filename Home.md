@@ -1,6 +1,6 @@
 Welcome to the ngx-validator wiki!
 
-for further information please navigate to following pages:
+For this library's documentation please navigate to following pages:
 
 [About this project](https://github.com/SkeletonSkelettron/ngx-validator/wiki/About-this-project)
 
