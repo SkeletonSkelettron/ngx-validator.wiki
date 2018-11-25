@@ -1,4 +1,4 @@
-<ngx-label-for> is angular component, which's sole purpose is to display class's property name, which is defined in @Name() decorator.
+`<ngx-label-for>` is angular component, which's sole purpose is to display class's property name, which is defined in @Name() decorator.
 
 It has following parameters:
 
