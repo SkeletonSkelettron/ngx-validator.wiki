@@ -21,7 +21,7 @@ Instance of a class. `[model]="heroItem"`
 Name of the property for which this component should display name. `[field]="'heroName'"`
 
 #### inputClass
-Css class for this component. `[labelClass]="'form-control input-sm'"`.  
+Css class for this component. `[inputClass]="'form-control input-sm'"`.  
 Default value is 'form-control'.  
 
 Sample usage:
@@ -49,7 +49,7 @@ import { Hero } from '../hero';
   templateUrl: './hero.component.html',
   styleUrls: ['./hero.component.css']
 })
-export class GgComponent implements OnInit {
+export class HeroComponent implements OnInit {
 
   heroItem: Hero;
 
