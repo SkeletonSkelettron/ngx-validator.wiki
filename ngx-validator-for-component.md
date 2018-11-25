@@ -31,7 +31,7 @@ import { Hero } from '../hero';
   templateUrl: './hero.component.html',
   styleUrls: ['./hero.component.css']
 })
-export class GgComponent implements OnInit {
+export class HeroComponent implements OnInit {
 
   heroItem: Hero;
 
