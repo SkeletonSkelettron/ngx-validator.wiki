@@ -133,7 +133,7 @@ Checks if property value is not null or undefined
 ### RequiredIf
 Checks if value is set if class's other property has specific value 
 ```javascript
-  @RequiredIf({ field: 'age', value: 18, error: 'hero should have driver's license number' })
+  @RequiredIf({ field: 'age', value: 18, error: 'hero should have driver\'s license number' })
   driverLicenseNumber: string;
 ```
 
@@ -147,14 +147,14 @@ Checks if entered value matches specified pattern
 ### MinValue
 Checks if entered value is greater than specified value
 ```javascript
-  @MinValue({ value: 21, error: 'Hero's age should be more than 21' })
+  @MinValue({ value: 21, error: 'Hero\'s age should be more than 21' })
   age: number;
 ```
 
 ### MaxValue
 Checks if entered value is less than specified value
 ```javascript
-  @MaxValue({ value: 60, error: 'Hero's age should be no more than 60' })
+  @MaxValue({ value: 60, error: 'Hero\'s age should be no more than 60' })
   age: number;
 ```
 
@@ -182,7 +182,7 @@ Checks if entered value is valid email
 ### ValueRange
 Checks if entered value is in specified range
 ```javascript
-  @ValueRange({min: 21, max: 60, error: 'Hero's age should be between 21 and 60 years'})
+  @ValueRange({min: 21, max: 60, error: 'Hero\'s age should be between 21 and 60 years'})
   age: number;
 ```
 
@@ -190,7 +190,7 @@ Checks if entered value is in specified range
   Defines custom validation logic and checks if entered value meets it
 ```javascript
   @Custom({
-    value: 17, error: 'Hero's age should not be when email is "pref.ge1@gmail.com" and name is "Ricci"', 
+    value: 17, error: 'Hero\'s age should not be when email is "pref.ge1@gmail.com" and name is "Ricci"', 
    customFunc: (value: number, hr: Hero) => {
       if (hr.email === 'pref.ge1@gmail.com' && hr.heroName === 'Ricci') {
         return false;
