@@ -51,7 +51,7 @@ export enum DataTypeEnum {
 
 ## Usage 
 
-Suppose, we have following class. For this library, in order to function properly, each class instance should be created by `new` keyword. new Hero(), in this case.  
+Suppose, we have following class. For this library, in order to function properly, each class instance should be created by `new` keyword. `new Hero()`, in this case.  
 
 ```javascript
 class Hero {
