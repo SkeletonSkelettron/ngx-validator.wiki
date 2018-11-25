@@ -1,4 +1,4 @@
-ngx-validator is a directive, which is binded to html input element and which evaluates input's value by the validations defined in class property decorators. Upon binding it should receieve instance of the class as parameter.
+ngx-validator is a directive, which is binded to html input element and which evaluates input's value by the validations defined in class property decorators.  Upon binding it should receieve instance of the class as parameter.
 usage:
 
 ```html
