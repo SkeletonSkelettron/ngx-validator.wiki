@@ -1,0 +1,33 @@
+ngx-validator is a directive, which is binded to html input element and which evaluates input's value by the validations defined in class property decorators. Upon binding it should receieve instance of the class as parameter.
+usage:
+
+```html
+<form #heroForm="ngForm">
+  <input name="heroName" [(ngModel)]="heroItem.heroName" [ngx-validator]="heroItem"/>
+
+  <input type="submit" value="Save" >
+</form>
+
+```
+
+```javascript
+import { Component, OnInit } from '@angular/core';
+import { Hero } from '../hero';
+
+@Component({
+  selector: 'app-gg',
+  templateUrl: './gg.component.html',
+  styleUrls: ['./gg.component.css']
+})
+export class GgComponent implements OnInit {
+
+  heroItem: Hero;
+
+  constructor() { }
+
+  ngOnInit() {
+    this.heroItem = new Hero();
+  }
+}
+
+```
