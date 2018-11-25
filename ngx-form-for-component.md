@@ -24,7 +24,7 @@ Sample usage:
 
 
 ```html
-    <ngx-form-for [model]="model" (submitForm)="submitValue($event)"> </ngx-form-for>
+<ngx-form-for [model]="model" (submitForm)="submitValue($event)"> </ngx-form-for>
 ```
 
 ```javascript
