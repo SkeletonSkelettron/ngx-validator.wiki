@@ -1,3 +1,3 @@
-It is an angular library which work on data based on typescript class property decorators.  It is analog of data annotations in C#. This library depends on @ngx-translate/core for translations support.
+It is an angular template driven forms validation library, which works on data based on typescript class property decorators.  It is analog of data annotations in C#. This library depends on @ngx-translate/core for translations support.
 
 Everything in this library works with class instance objects.  That is because the way typescript works itself. If we want to have meta data on class properties at run time, we should create instance of a class, otherwise, setting or getting property decorator metadata would be impossible. 
