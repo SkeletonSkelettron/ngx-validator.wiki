@@ -13,7 +13,7 @@
 11. NotContains(param: ParamInputModel)
 12. StringLength(param: RangeInputModel)
 13. Email(param: string)
-14. ValueRange(param: RangeInputModel)
+14. Range(param: RangeInputModel)
 15. Custom(param: ParamInputModel)
 16. NoForm()
 17. ReadOnly()
@@ -180,7 +180,7 @@ Checks if entered value is valid email
   email: string;
 ```
 
-### ValueRange
+### Range
 Checks if entered value is in specified range
 ```javascript
   @ValueRange({min: 21, max: 60, error: 'Hero\'s age should be between 21 and 60 years'})
