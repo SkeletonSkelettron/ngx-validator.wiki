@@ -29,9 +29,9 @@ Name of the property for which this component should display name. `[field]="'he
 Css class for this component. `[inputClass]="'form-control input-sm'"`.  
 Default value is 'form-control'.  
 
-***
-###Sample:
 
+### Sample:
+***
 
 ```html
 <form #heroForm="ngForm">
