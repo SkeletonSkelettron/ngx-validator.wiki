@@ -1,7 +1,7 @@
 ngx-validator is a directive, which is binded to html input element and which evaluates input's value by the validations defined in class property decorators.  
 Upon binding it should receieve instance of the class as parameter. Also, input's name property must have value of the property name on which it's binded by ngModel.
 
-### Usage:
+### Sample:
 ***
 
 ```html
