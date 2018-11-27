@@ -1,6 +1,9 @@
 `<ngx-form-for>` is angular component, which generates form from class instance.  
 It has following parameters:  
 
+### Parameters
+***
+
 #### model
 Instance of a class. `[model]="heroItem"`
 
@@ -20,8 +23,8 @@ each field's value of this object will be used in generated form accordingly. Ot
 it is @Output parameter EventEmitter and will fire form submit `(submitForm)="submitValue($event)"`  
 $event here will output object of Hero class in this case.  
 
-Sample usage:
-
+### Sample:
+***
 
 ```html
 <ngx-form-for [model]="model" (submitForm)="submitValue($event)"> </ngx-form-for>
