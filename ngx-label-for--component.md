@@ -1,6 +1,7 @@
 `<ngx-label-for>` is angular component, which's sole purpose is to display class's property name, which is defined in @Name() decorator.
 
-It has following parameters:
+### Parameters
+***
 
 #### model
 Instance of a class. `[model]="heroItem"`
@@ -11,7 +12,8 @@ Name of the property for which this component should display name. `[field]="'he
 #### labelClass
 Css class for this component. `[labelClass]="'label-default'"`  
 
-Sample usage:
+### Sample:
+***
 
 ```html
 <form #heroForm="ngForm">
