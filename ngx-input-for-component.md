@@ -13,7 +13,11 @@ Currently following types are supported:
 
 In any other cases it will output `<input>` element, with `type="text" `
 
-It has following parameters:
+
+
+### Parameters
+***
+
 
 #### model
 Instance of a class. `[model]="heroItem"`
@@ -25,7 +29,8 @@ Name of the property for which this component should display name. `[field]="'he
 Css class for this component. `[inputClass]="'form-control input-sm'"`.  
 Default value is 'form-control'.  
 
-Sample usage:
+***
+###Sample:
 
 
 ```html
