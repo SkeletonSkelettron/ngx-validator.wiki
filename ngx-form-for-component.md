@@ -53,6 +53,8 @@ export class HeroComponent implements OnInit {
 ```
 
 ### Custom template support
+***
+
 This component can also support custom templates for specified fields:  
 ```html
 <ngx-form-for
