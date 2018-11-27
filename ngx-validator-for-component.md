@@ -1,6 +1,7 @@
 `ngx-validator-for` is angular component and it's purpose is to display form validation errors.
 
-It has following parameters:
+### Parameters
+***
 
 #### errors
 error messages to display. `[errors]="errors"`
@@ -9,7 +10,8 @@ error messages to display. `[errors]="errors"`
 Css class for this component. `[errorClass]="'error-class'"`.  
 Default value is 'text-danger'  
 
-Sample usage:
+### Sample:
+***
 
 
 ```html
