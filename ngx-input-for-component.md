@@ -22,9 +22,6 @@ In any other cases it will output `<input>` element, with `type="text" `
 #### model
 Instance of a class. `[model]="heroItem"`
 
-#### field
-Name of the property for which this component should display name. `[field]="'heroName'"`
-
 #### inputClass
 Css class for this component. `[inputClass]="'form-control input-sm'"`.  
 Default value is 'form-control'.  
