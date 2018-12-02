@@ -35,7 +35,7 @@ export enum DataTypeEnum {
 
 ## Usage 
 
-Suppose, we have following class. For this library, in order to function properly, each class instance should be created by `new` keyword. `new Hero()`, in this case.  Every property, for which we want to use decorators, should be initialized  in class constructor.
+Suppose, we have following class. For this library, in order to function properly, each class instance should be created by `new` keyword. `new Hero()`, in this case. 
 
 ```javascript
 class Hero {
@@ -53,23 +53,6 @@ class Hero {
   confirmPassword: string;
   driverLicenseNumber: string;
   alterEgo?: string;
-
-  constructor() {
-    this.age = 33;
-    this.id = 0;
-    this.alterEgo = '';
-    this.bankAccount = '';
-    this.creditCard = '';
-    this.email = 'pref.ge1@gmail.com';
-    this.heroName = '';
-    this.mobile = '';
-    this.power = 2;
-    this.birthdate = null;
-    this.password = '';
-    this.confirmPassword = '';
-    this.driverLicenseNumber = '';
-  }
-
 }
 ```
 ### DataType
