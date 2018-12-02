@@ -23,20 +23,6 @@
 ### Input parameter types are following:
 
 ```javascript
-export interface ParamInputModel {
-    value?: any;
-    field?: string;
-    error: string;
-    customValue?: any;
-    customFunc?: (propertyValue: any, dataModel?: any) => boolean;
-}
-
-export interface RangeInputModel {
-    min?: number | Date;
-    max?: number | Date;
-    error: string;
-}
-
 export enum DataTypeEnum {
     Int,
     Number,
