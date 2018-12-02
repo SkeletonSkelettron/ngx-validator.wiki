@@ -1,5 +1,5 @@
 ## This library has following class property decorators:
-
+```javascript
 1. DataType(param: { value: DataTypeEnum, error: string })
 2. CreditCard(param: { error: string })
 3. Contains(param: { value: string, error: string })
@@ -18,6 +18,7 @@
 16. NoForm()
 17. ReadOnly()
 18. Placeholder(param: string)
+```
 
 ### Input parameter types are following:
 
