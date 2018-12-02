@@ -18,11 +18,7 @@
 16. NoForm()
 17. ReadOnly()
 18. Placeholder(param: string)
-```
 
-### Input parameter types are following:
-
-```javascript
 export enum DataTypeEnum {
     Int,
     Number,
