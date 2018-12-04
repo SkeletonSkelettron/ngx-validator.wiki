@@ -27,7 +27,7 @@ Css class for this component. `[inputClass]="'form-control input-sm'"`.
 Default value is 'form-control'.  
 
 
-### Sample:
+### Template driven form sample:
 ***
 
 ```html
@@ -55,6 +55,50 @@ import { Hero } from '../hero';
 export class HeroComponent implements OnInit {
 
   heroItem: Hero;
+
+  constructor() { }
+
+  ngOnInit() {
+    this.heroItem = new Hero();
+  }
+}
+
+```
+
+### Reactive form sample:
+***
+
+```html
+<form [formGroup]="heroForm" class="form-group">
+  <ngx-label-for [model]="heroItem" [field]="'heroName'"></ngx-label-for>
+
+  <ngx-input-for [model]="heroItem" formControlName="heroName" ></ngx-input-for>
+
+  <ngx-validator-for [errors]="heroForm.get('heroName').errors"></ngx-validator-for>
+
+  <input type="submit" value="Save" >
+</form>
+
+```
+
+```javascript
+import { Component, OnInit } from '@angular/core';
+import { Hero } from '../hero';
+
+@Component({
+  selector: 'app-hero',
+  templateUrl: './hero.component.html',
+  styleUrls: ['./hero.component.css']
+})
+export class HeroComponent implements OnInit {
+
+  heroItem: Hero;
+
+  heroForm = this.fb.group({
+    heroName: ['', Validators.required],
+    age: [''],
+    email: ['']
+  });
 
   constructor() { }
 
