@@ -95,7 +95,7 @@ export class HeroComponent implements OnInit {
   heroItem: Hero;
 
   heroForm = this.fb.group({
-    heroName: ['', Validators.required],
+    heroName: [''],
     age: [''],
     email: ['']
   });
