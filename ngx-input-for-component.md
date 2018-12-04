@@ -100,7 +100,7 @@ export class HeroComponent implements OnInit {
     email: ['']
   });
 
-  constructor() { }
+  constructor(private fb: FormBuilder) { }
 
   ngOnInit() {
     this.heroItem = new Hero();
