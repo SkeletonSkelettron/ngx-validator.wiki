@@ -17,7 +17,7 @@ interface CssInputModel {
     error: string;
 }
 ```
-each field's value of this object will be used in generated form accordingly. Otherwise, default values will be used.
+This component generates inputs for object's that properties, which have decorators defined, or are initialized  by cunstructor.
 
 #### submitForm
 it is @Output parameter EventEmitter and will fire form submit `(submitForm)="submitValue($event)"`  
