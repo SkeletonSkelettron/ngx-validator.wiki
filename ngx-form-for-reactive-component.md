@@ -20,7 +20,7 @@ interface CssInputModel {
 ### autoComplete
 Sets autocomplete 'off' or 'on' of the form. Default vaule 'on'
 
-each field's value of this object will be used in generated form accordingly. Otherwise, default values will be used.
+This component generates inputs for object's properties, which have decorators defined. Then it checks if they have corresponding object in formgroup object and if it finds, then input is generated for this specific field.
 
 #### submitForm
 it is @Output parameter EventEmitter and will fire form submit `(submitForm)="submitValue($event)"`  
