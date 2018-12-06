@@ -16,3 +16,4 @@ For documentation please navigate to following pages:
 
 [**`<ngx-form-for>` component**](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-form-for-component)
 
+[**`<ngx-form-for-reactive>` component**](https://github.com/SkeletonSkelettron/ngx-validator/wiki/ngx-form-for-reactive-component)
