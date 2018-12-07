@@ -19,6 +19,9 @@
 17. ReadOnly()
 18. Placeholder(param: string)
 
+//Class decorator
+19. ModelState()
+
 export enum DataTypeEnum {
     Int,
     Number,
@@ -188,3 +191,27 @@ Sets input's placeholder value
   @Placeholder('Input hero\'s name')
   heroName: string;
 ```
+
+### ModelState
+**Experimental feature, may introduce breaking changes in future.**
+In order this decorator to work properly, class should have  the following two properties of function type:
+```javascript
+@ModelState
+Class Hero{
+  IsValid: PropertyFunction<boolean>;
+  ModelErrors: PropertyFunction<{ [key: string]: any }>;
+
+  Id: number;
+  
+  @Name('Hero Name')
+  @Required('field required')
+  @Placeholder('placeholder')
+  @Email('Value should be an email')
+  @StringLength({ min: 5, max: 10, error: 'field must be  {0} and max {1} symbols length' })
+  heroName?: string;
+}
+```
+Then, ModelState decorator implements them and they return the following data: 
+IsValid() returns validation result of class instance, 
+ModelErrors() returns class validation errors object.
+
