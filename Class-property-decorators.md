@@ -1,4 +1,4 @@
-## This library has following class property decorators:
+## This library has following class property decorators and types:
 ```javascript
 1. DataType(param: { value: DataTypeEnum, error: string })
 2. CreditCard(param: { error: string })
@@ -34,6 +34,16 @@ export enum DataTypeEnum {
     Array,
     Upload
 }
+
+export interface CssInputModel {
+    group: string;
+    label: string;
+    input: string;
+    error: string;
+}
+
+export type PropertyFunction<T> = () => T;
+
 ```
 
 ## Usage 
