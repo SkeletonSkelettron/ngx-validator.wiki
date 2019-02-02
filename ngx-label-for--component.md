@@ -9,16 +9,21 @@ Instance of a class. `[model]="heroItem"`
 #### field
 Name of the property for which this component should display name. `[field]="'heroName'"`
 
-#### labelClass
-Css class for this component. `[labelClass]="'label-default'"`  
-
 ### Sample:
 ***
 
 ```html
 <form #heroForm="ngForm">
-  <ngx-label-for [model]="heroItem" [field]="'heroName'" [labelClass]="'label-default'"></ngx-label-for>
-  <input name="heroName" [(ngModel)]="heroItem.heroName" [ngx-validator]="heroItem"/>
+            <ngx-label-for
+                [model]="model"
+                class="control-label"
+                [field]="'heroName'"></ngx-label-for>
+            <input
+                name="heroName"
+                id="heroName"
+                [(ngModel)]="model.heroName"
+                class="form-control"
+                [ngx-validator]="model">
 
   <input type="submit" value="Save" >
 </form>
