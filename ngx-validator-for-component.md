@@ -6,19 +6,23 @@
 #### errors
 error messages to display. `[errors]="errors"`
 
-#### errorClass
-Css class for this component. `[errorClass]="'error-class'"`.  
-Default value is 'text-danger'  
-
 ### Sample:
 ***
 
 
 ```html
 <form #heroForm="ngForm">
-  <ngx-label-for [model]="heroItem" [field]="'heroName'"></ngx-label-for>
-  <input name="heroName" [(ngModel)]="heroItem.heroName" [ngx-validator]="heroItem"/>
-  <ngx-validator-for [errors]="heroForm.controls['heroName']?.errors"></ngx-validator-for>
+            <ngx-label-for
+                [model]="model"
+                [field]="'age'"></ngx-label-for>
+            <ngx-input-for
+                [model]="model"
+                name="age"
+                class="form-control"
+                [(ngModel)]="model.age"></ngx-input-for>
+            <ngx-validator-for
+                [errors]="heroForm.controls['age']?.errors"
+                class="text-danger"></ngx-validator-for>
   <input type="submit" value="Save" >
 </form>
 
