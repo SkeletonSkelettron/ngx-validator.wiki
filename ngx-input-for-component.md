@@ -27,11 +27,18 @@ Instance of a class. `[model]="heroItem"`
 
 ```html
 <form #heroForm="ngForm">
-  <ngx-label-for [model]="heroItem" [field]="'heroName'"></ngx-label-for>
-
-  <ngx-input-for [model]="heroItem" name="heroName" [(ngModel)]="heroItem.heroName"></ngx-input-for>
-
-  <ngx-validator-for [errors]="heroForm.controls['heroName']?.errors"></ngx-validator-for>
+            <ngx-label-for
+                [model]="model"
+                class="control-label"
+                [field]="'heroName'"></ngx-label-for>
+            <ngx-input-for
+                [model]="model"
+                name="heroName"
+                class="form-control"
+                [(ngModel)]="model.heroName"></ngx-input-for>
+            <ngx-validator-for
+                [errors]="heroForm.controls['heroName']?.errors"
+                class="text-danger"></ngx-validator-for>
 
   <input type="submit" value="Save" >
 </form>
