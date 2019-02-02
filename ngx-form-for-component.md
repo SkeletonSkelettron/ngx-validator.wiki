@@ -10,7 +10,7 @@ Instance of a class. `[model]="heroItem"`
 
 #### autoComplete
 Specifies if autocomplete is active in form. `[autocomplete]="off"`  
-Defult is on
+Defult is 'on'
 
 #### cssClasses
 Css classes for generated control. `[cssClasses]="cssClassesObj"` where cssClassesObj is type of 
