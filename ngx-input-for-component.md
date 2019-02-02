@@ -22,11 +22,6 @@ In any other cases it will output `<input>` element, with `type="text" `
 #### model
 Instance of a class. `[model]="heroItem"`
 
-#### inputClass
-Css class for this component. `[inputClass]="'form-control input-sm'"`.  
-Default value is 'form-control'.  
-
-
 ### Template driven form sample:
 ***
 
