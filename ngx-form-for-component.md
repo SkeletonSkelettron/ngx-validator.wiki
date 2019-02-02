@@ -9,7 +9,7 @@ Instance of a class. `[model]="heroItem"`
 
 
 #### autoComplete
-Specifies if autocomplete is active in form. `[autocomplete]="off"`
+Specifies if autocomplete is active in form. `[autocomplete]="off"`  
 Defult is on
 
 #### cssClasses
