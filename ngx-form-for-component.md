@@ -64,6 +64,7 @@ This component can also support custom templates for specified fields:
 ```html
 <ngx-form-for
     [model]="model"
+    [autoComplete]="'off'"
     (submitForm)="submitValue($event)">
 
     <ng-template
